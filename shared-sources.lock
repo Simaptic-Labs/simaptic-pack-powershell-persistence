@@ -1,0 +1,6 @@
+empire_pack_ci: 9139ca9f1604076cb2d4e0bdd9f1e72dfd4531ed
+files:
+  credentials/Invoke-Mimikatz.ps1: cd29dfe9a817784276b109609de24f5d4c4c7cea201a1193518b12d3eef7cc91
+  situational_awareness/network/powerview.ps1: efcc98de419810690bf88c39873d4871554eff40df9db7206a8d4108e5ec4420
+roots:
+- powershell/persistence
