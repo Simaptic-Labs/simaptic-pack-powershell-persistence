@@ -30,10 +30,6 @@ language: powershell
 min_language_version: '2'
 comments: []
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: CleanUp
     description: Re-enable machine password changes.
     required: false
