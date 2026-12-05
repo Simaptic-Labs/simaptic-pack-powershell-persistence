@@ -74,12 +74,9 @@ Invoke-DeadUserBackdoor"""
             raise ModuleValidationException("Invalid listener: " + listener_name)
 
         # set the listener value for the launcher
-        stager = context.main_menu.stagertemplatesv2.new_instance("multi_launcher")
-        stager.options["Listener"]["Value"] = listener_name
-        stager.options["Base64"]["Value"] = False
-
-        # and generate the code
-        stager_code = stager.generate()
+        stager_code = context.main_menu.stagergenv2.generate_launcher(
+            listener_name, language="powershell", encode=False
+        )
 
         if stager_code == "":
             raise ModuleValidationException("Error creating stager")
