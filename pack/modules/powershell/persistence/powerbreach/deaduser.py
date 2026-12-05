@@ -78,7 +78,7 @@ Invoke-DeadUserBackdoor"""
             listener_name, language="powershell", encode=False
         )
 
-        if stager_code == "":
+        if not stager_code:
             raise ModuleValidationException("Error creating stager")
 
         script = script.replace("REPLACE_LAUNCHER", stager_code)
