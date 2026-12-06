@@ -73,7 +73,7 @@ Invoke-DeadUserBackdoor"""
             # not a valid listener, return nothing for the script
             raise ModuleValidationException("Invalid listener: " + listener_name)
 
-        # set the listener value for the launcher
+        # build the (unencoded) launcher for the listener
         stager_code = context.main_menu.stagergenv2.generate_launcher(
             listener_name, language="powershell", encode=False
         )
