@@ -5,7 +5,7 @@ All notable changes to `empire-pack-powershell-persistence` are documented here,
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
-## [Unreleased]
+## [1.0.1]
 
 ### Changed
 
