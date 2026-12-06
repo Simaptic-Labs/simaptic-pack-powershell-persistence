@@ -59,7 +59,7 @@ Invoke-EventLogBackdoor"""
             encode=False,
         )
 
-        if stager_code == "":
+        if not stager_code:
             raise ModuleValidationException("Error in launcher generation.")
         script = script.replace("REPLACE_LAUNCHER", stager_code)
 
