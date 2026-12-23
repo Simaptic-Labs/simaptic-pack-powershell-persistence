@@ -1,4 +1,4 @@
-# empire-pack-powershell-persistence
+# simaptic-pack-powershell-persistence
 
 PowerShell persistence modules
 

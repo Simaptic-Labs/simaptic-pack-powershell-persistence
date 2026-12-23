@@ -30,10 +30,6 @@ min_language_version: '2'
 comments:
   - https://www.hull1.com/scriptit/2020/08/15/customize-shortcut-icon.html
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: LNKName
     description: The name you want to make the LNK named. For example, Backup
     required: true
