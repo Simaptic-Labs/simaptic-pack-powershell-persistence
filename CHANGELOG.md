@@ -5,6 +5,12 @@ All notable changes to `simaptic-pack-powershell-persistence` are documented her
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.0.3]
+
+### Fixed
+
+- All 18 custom-generate modules still had `from empire` imports, causing `ModuleNotFoundError: No module named 'empire'` at startup. Renamed to `from simaptic`.
+
 ## [1.0.1]
 
 ### Changed

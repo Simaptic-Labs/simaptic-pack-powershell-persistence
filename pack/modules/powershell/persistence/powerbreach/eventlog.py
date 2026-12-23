@@ -1,9 +1,9 @@
-from empire.server.common import helpers
-from empire.server.core.exceptions import ModuleValidationException
-from empire.server.core.module_context import ModuleContext
-from empire.server.core.module_models import ModuleResult
-from empire.server.utils.module_util import write_module_outfile
-from empire.server.utils.option_util import coerce_legacy_value
+from simaptic.server.common import helpers
+from simaptic.server.core.exceptions import ModuleValidationException
+from simaptic.server.core.module_context import ModuleContext
+from simaptic.server.core.module_models import ModuleResult
+from simaptic.server.utils.module_util import write_module_outfile
+from simaptic.server.utils.option_util import coerce_legacy_value
 
 
 class Module:
